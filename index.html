@@ -1,0 +1,1214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fikir Psych Counseling Center | Where You Talk to Heal</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+Ethiopic:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #4A6FA5;
+            --primary-dark: #38588C;
+            --secondary: #9B6B9E;
+            --light: #F8F9FA;
+            --dark: #333333;
+            --gray: #6C757D;
+            --light-gray: #E9ECEF;
+            --success: #28A745;
+            --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            --radius: 8px;
+            --transition: all 0.3s ease;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: var(--dark);
+            background-color: #fff;
+            overflow-x: hidden;
+        }
+        
+        .amharic {
+            font-family: 'Noto Sans Ethiopic', 'Inter', sans-serif;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header */
+        header {
+            background-color: white;
+            box-shadow: var(--shadow);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .logo-icon {
+            color: var(--primary);
+            font-size: 28px;
+        }
+        
+        .logo-text {
+            font-weight: 700;
+            font-size: 22px;
+            color: var(--primary);
+        }
+        
+        .logo-text span {
+            color: var(--secondary);
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 30px;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+            transition: var(--transition);
+            position: relative;
+        }
+        
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+        
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            background: var(--primary);
+            left: 0;
+            bottom: -5px;
+            transition: var(--transition);
+        }
+        
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+        
+        .language-toggle {
+            display: flex;
+            gap: 5px;
+            margin-left: 20px;
+        }
+        
+        .lang-btn {
+            background: none;
+            border: 1px solid var(--light-gray);
+            padding: 5px 12px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+        
+        .lang-btn.active {
+            background-color: var(--primary);
+            color: white;
+            border-color: var(--primary);
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            font-size: 24px;
+            background: none;
+            border: none;
+            color: var(--primary);
+            cursor: pointer;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(74, 111, 165, 0.9), rgba(155, 107, 158, 0.8)), url('https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 160px 0 100px;
+            text-align: center;
+            margin-top: 80px;
+        }
+        
+        .hero h1 {
+            font-size: 3.2rem;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+        
+        .hero p {
+            font-size: 1.4rem;
+            max-width: 800px;
+            margin: 0 auto 30px;
+            opacity: 0.95;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background-color: white;
+            color: var(--primary);
+            padding: 15px 35px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: var(--transition);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            margin-top: 20px;
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+            background-color: var(--light);
+        }
+        
+        /* Sections */
+        section {
+            padding: 80px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 15px;
+            position: relative;
+            display: inline-block;
+        }
+        
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            width: 70px;
+            height: 4px;
+            background: var(--secondary);
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 2px;
+        }
+        
+        .section-title p {
+            color: var(--gray);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        /* About */
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+        
+        .profile-img {
+            width: 100%;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+        
+        .profile-img:hover {
+            transform: scale(1.02);
+        }
+        
+        .about-text h3 {
+            font-size: 1.8rem;
+            color: var(--primary-dark);
+            margin-bottom: 20px;
+        }
+        
+        .about-text p {
+            margin-bottom: 20px;
+            color: var(--dark);
+        }
+        
+        .experience-badge {
+            display: inline-block;
+            background-color: var(--primary);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-weight: 600;
+            margin-top: 10px;
+            box-shadow: var(--shadow);
+        }
+        
+        /* Services */
+        .services {
+            background-color: var(--light);
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .service-card {
+            background-color: white;
+            border-radius: var(--radius);
+            padding: 30px;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            text-align: center;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .service-icon {
+            font-size: 40px;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+        
+        .service-card h3 {
+            margin-bottom: 15px;
+            color: var(--primary-dark);
+        }
+        
+        /* Consent Form */
+        .form-container {
+            background-color: white;
+            border-radius: var(--radius);
+            padding: 40px;
+            box-shadow: var(--shadow);
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .form-section {
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 1px solid var(--light-gray);
+        }
+        
+        .form-section:last-child {
+            border-bottom: none;
+        }
+        
+        .form-section h3 {
+            color: var(--primary-dark);
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+        }
+        
+        .form-section p, .form-section li {
+            margin-bottom: 10px;
+            color: var(--dark);
+        }
+        
+        .form-section ul {
+            padding-left: 20px;
+        }
+        
+        .highlight-box {
+            background-color: var(--light-gray);
+            padding: 20px;
+            border-radius: var(--radius);
+            margin: 20px 0;
+            border-left: 4px solid var(--primary);
+        }
+        
+        .fee-box {
+            background-color: #f0f7ff;
+            padding: 25px;
+            border-radius: var(--radius);
+            margin: 20px 0;
+            text-align: center;
+            border: 1px solid var(--primary);
+        }
+        
+        .fee-box h4 {
+            color: var(--primary-dark);
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+        
+        .fee-amount {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin: 10px 0;
+        }
+        
+        /* Contact */
+        .contact {
+            background-color: var(--light);
+        }
+        
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+        
+        .contact-card {
+            background-color: white;
+            border-radius: var(--radius);
+            padding: 30px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+        
+        .contact-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .contact-icon {
+            font-size: 40px;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+        
+        .contact-card h3 {
+            margin-bottom: 15px;
+            color: var(--primary-dark);
+        }
+        
+        .contact-link {
+            display: inline-block;
+            margin-top: 10px;
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 500;
+        }
+        
+        .contact-link:hover {
+            text-decoration: underline;
+        }
+        
+        .telegram-group {
+            background-color: white;
+            border-radius: var(--radius);
+            padding: 30px;
+            box-shadow: var(--shadow);
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .telegram-group h3 {
+            color: var(--primary-dark);
+            margin-bottom: 20px;
+        }
+        
+        .member-count {
+            display: inline-block;
+            background-color: var(--success);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-weight: 600;
+            margin: 15px 0;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--primary-dark);
+            color: white;
+            padding: 50px 0 20px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-logo {
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: white;
+        }
+        
+        .footer-links h4 {
+            margin-bottom: 20px;
+            font-size: 1.2rem;
+        }
+        
+        .footer-links ul {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-links a {
+            color: #ddd;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        
+        .footer-links a:hover {
+            color: white;
+            padding-left: 5px;
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #ddd;
+            font-size: 0.9rem;
+        }
+        
+        /* Responsive */
+        @media (max-width: 992px) {
+            .hero h1 {
+                font-size: 2.8rem;
+            }
+            
+            .about-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .profile-img {
+                max-width: 500px;
+                margin: 0 auto;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .mobile-nav {
+                position: fixed;
+                top: 80px;
+                left: 0;
+                width: 100%;
+                background-color: white;
+                box-shadow: var(--shadow);
+                padding: 20px;
+                display: flex;
+                flex-direction: column;
+                gap: 20px;
+                transform: translateY(-100%);
+                transition: var(--transition);
+                z-index: 999;
+            }
+            
+            .mobile-nav.active {
+                transform: translateY(0);
+            }
+            
+            .hero {
+                padding: 140px 0 80px;
+            }
+            
+            .hero h1 {
+                font-size: 2.3rem;
+            }
+            
+            .hero p {
+                font-size: 1.2rem;
+            }
+            
+            section {
+                padding: 60px 0;
+            }
+            
+            .section-title h2 {
+                font-size: 2rem;
+            }
+            
+            .form-container {
+                padding: 25px;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .hero p {
+                font-size: 1.1rem;
+            }
+            
+            .cta-button {
+                padding: 12px 25px;
+            }
+            
+            .section-title h2 {
+                font-size: 1.8rem;
+            }
+            
+            .contact-card {
+                padding: 20px;
+            }
+        }
+        
+        /* Language Toggle */
+        .lang-content {
+            display: none;
+        }
+        
+        .lang-content.active {
+            display: block;
+        }
+        
+        /* Back to top button */
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            background-color: var(--primary);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 20px;
+            cursor: pointer;
+            transition: var(--transition);
+            opacity: 0;
+            visibility: hidden;
+            z-index: 999;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+        
+        .back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        .back-to-top:hover {
+            background-color: var(--primary-dark);
+            transform: translateY(-3px);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="nav-container">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <div class="logo-text">Fikir<span>Psych</span></div>
+                </div>
+                
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <nav class="nav-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#services">Services</a>
+                    <a href="#consent">Consent Form</a>
+                    <a href="#contact">Contact</a>
+                    <div class="language-toggle">
+                        <button class="lang-btn active" data-lang="en">EN</button>
+                        <button class="lang-btn" data-lang="am">AM</button>
+                    </div>
+                </nav>
+            </div>
+        </div>
+        
+      
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="lang-content active" data-lang="en">
+                <h1>Welcome to Fikir Psych Counseling Center</h1>
+                <p>Where you talk to heal 🗣🧠 Professional counseling services for emotional, behavioral, relational, and mental health challenges.</p>
+                <a href="#contact" class="cta-button">Start Your Healing Journey</a>
+            </div>
+            <div class="lang-content amharic" data-lang="am">
+                <h1>ወደ ፍቅር ስነልቦና የምክክር ማዕከል እንኳን በደህና መጡ</h1>
+                <p>በምክክር እንዳን! 🗣🧠 ስሜታዊ፣ ባህሪያዊ፣ ግንኙነታዊ እና የአእምሮ ጤና ተግዳሮቶች የሚያጋጥሙ ሰዎች ሙያዊ የምክክር አገልግሎት።</p>
+                <a href="#contact" class="cta-button">የመድሀኒት ጉዞዎን ይጀምሩ</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <div class="section-title">
+                <div class="lang-content active" data-lang="en">
+                    <h2>About The Counselor</h2>
+                    <p>Meet Fikrte Getahun, a dedicated Health Officer & Counseling Psychologist with over 5 years of clinical and counseling experience.</p>
+                </div>
+                <div class="lang-content amharic" data-lang="am">
+                    <h2>ስለ አማካሪው</h2>
+                    <p>ፍቅርተ ጌታሁንን ያግኙ፣ ከአምስት ዓመታት በላይ የስራ ልምድ ያላት የጤና መኮንን እና የምክክር ሥነ-ልቦና ባለሙያ።</p>
+                </div>
+            </div>
+            
+            <div class="about-content">
+                <div>
+                    <img src="psycho.jpg" alt="Counselor Fikrte Getahun" class="profile-img">
+                </div>
+                <div class="about-text">
+                    <div class="lang-content active" data-lang="en">
+                        <h3>Fikrte Getahun, MA</h3>
+                        <p><strong>Health Officer & Counseling Psychologist</strong></p>
+                        <p>With over five years of clinical and counseling experience working with international NGOs and local hospitals, I bring a multidisciplinary approach to counseling that prioritizes empathy and understanding.</p>
+                        <p>My unique feature is combining medical knowledge with psychological expertise to provide holistic care that addresses both mental and physical wellbeing.</p>
+                        <p>I believe in creating a safe, confidential space where clients can explore their challenges and work toward meaningful change and resilience.</p>
+                        <div class="experience-badge">5+ Years Experience</div>
+                    </div>
+                    <div class="lang-content amharic" data-lang="am">
+                        <h3>ፍቅርተ ጌታሁን፣ ማስተርስ</h3>
+                        <p><strong>የጤና መኮንን እና የምክክር ሥነ-ልቦና ባለሙያ</strong></p>
+                        <p>ከአምስት ዓመታት በላይ የስራ ልምድ በአለም አቀፍ የመንግስታዊ ያልሆኑ ድርጅቶች እና በአካባቢያዊ ሆስፒታሎች በመስራት፣ ርህራሄን እና ግንዛቤን በማቀድ የተለያዩ የሙያ አቀራረቦችን ወደ ምክክር አምጣለሁ።</p>
+                        <p>ልዩ መገለጫዬ የጤና እውቀትን ከሥነ-ልቦና ብቃት ጋር በማዋሃድ ሁለንተናዊ እንክብካቤ ማቅረብ ሲሆን ይህም የአእምሮ እና የሰውነት ደህንነትን በአንድነት ይመለከታል።</p>
+                        <p>በደህንነት የተጠበቀ ፣ ሚስጢራዊ ቦታ ለመፍጠር እምነት አለኝ በዚህም ተጠሪዎች ተግዳሮቶቻቸውን ሊመረምሩ እና ወሳኝ ለውጥ እና ጽናት ለመገንባት ይሠራሉ።</p>
+                        <div class="experience-badge amharic">5+ ዓመታት ልምድ</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-title">
+                <div class="lang-content active" data-lang="en">
+                    <h2>Our Services</h2>
+                    <p>Professional counseling services tailored to meet your individual needs and support your mental health journey.</p>
+                </div>
+                <div class="lang-content amharic" data-lang="am">
+                    <h2>አገልግሎቶቻችን</h2>
+                    <p>የግለሰብ ፍላጎቶችዎን ለመሟላት እና የአእምሮ ጤና ጉዞዎን ለመደገፍ የተበጁ ሙያዊ የምክክር አገልግሎቶች።</p>
+                </div>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-user-friends"></i>
+                    </div>
+                    <div class="lang-content active" data-lang="en">
+                        <h3>In-Person Counseling</h3>
+                        <p>Face-to-face counseling sessions in a comfortable, private setting designed to help you work through challenges with direct professional support.</p>
+                    </div>
+                    <div class="lang-content amharic" data-lang="am">
+                        <h3>በአካል ምክክር</h3>
+                        <p>በአካል በመገኘት የሚደረጉ የምክክር ጊዜያት፣ በሚገባ የግላዊነት መከበር ባለው አካባቢ በቀጥታ ከባለሙያ ድጋፍ ጋር ተግዳሮቶችዎን ለመቅረፍ።</p>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-laptop-house"></i>
+                    </div>
+                    <div class="lang-content active" data-lang="en">
+                        <h3>Online Counseling</h3>
+                        <p>Tele-counseling services available via secure video calls, providing flexibility and accessibility from the comfort of your own space.</p>
+                    </div>
+                    <div class="lang-content amharic" data-lang="am">
+                        <h3>በመስመር ላይ ምክክር</h3>
+                        <p>በደህንነት የተጠበቁ የቪዲዮ ጥሪዎች በኩል የሚገኙ የርቀት ምክክር አገልግሎቶች፣ በራስዎ ምቾት ከሆነው ቦታ ተለዋዋጭነትን እና ተደራሽነትን ያቀርባል።</p>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <div class="lang-content active" data-lang="en">
+                        <h3>Emotional Support</h3>
+                        <p>Specialized support for managing anxiety, depression, stress, relationship issues, trauma, and other emotional challenges.</p>
+                    </div>
+                    <div class="lang-content amharic" data-lang="am">
+                        <h3>ስሜታዊ ድጋፍ</h3>
+                        <p>ለጭንቀት፣ ድህነት፣ ግፊት፣ የግንኙነት ችግሮች፣ የአሰቃቂ ሁኔታዎች እና ሌሎች ስሜታዊ ተግዳሮቶች ልዩ ድጋፍ።</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Consent Form Section -->
+    <section id="consent">
+        <div class="container">
+            <div class="section-title">
+                <div class="lang-content active" data-lang="en">
+                    <h2>Counseling Consent Form</h2>
+                    <p>Important information about our counseling process, confidentiality, and policies.</p>
+                </div>
+                <div class="lang-content amharic" data-lang="am">
+                    <h2>የምክክር የስምምነት ቅፅ</h2>
+                    <p>ስለ የምክክር ሂደታችን፣ ሚስጢራዊነት እና ፖሊሲዎቻችን ጠቃሚ መረጃ።</p>
+                </div>
+            </div>
+            
+            <div class="form-container">
+                <!-- English Version -->
+                <div class="lang-content active" data-lang="en">
+                    <div class="form-section">
+                        <h3>1. Counselor Information</h3>
+                        <p><strong>Fikrte Getahun</strong>, Health Officer & Counseling Psychologist (MA). Over five years of clinical and counseling experience with international NGOs and local hospitals. Multidisciplinary approach and empathy are my unique features.</p>
+                    </div>
+                    
+                    <div class="form-section">
+                        <h3>2. Nature and Purpose of Counseling</h3>
+                        <p>Counseling is a professional psychological service that supports individuals to understand themselves, manage emotional, behavioral, relational, and mental health challenges, and build long-term resilience.</p>
+                        <p><strong>Services are provided through:</strong></p>
+                        <ul>
+                            <li>In-Person Counseling</li>
+                            <li>Online (Tele-Counseling)</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="form-section">
+                        <h3>3. Confidentiality</h3>
+                        <p>All information shared during counseling sessions is kept strictly confidential and protected according to professional ethical standards.</p>
+                        <div class="highlight-box">
+                            <p><strong>Confidentiality may be limited when:</strong></p>
+                            <ul>
+                                <li>Risk of serious harm to yourself or others</li>
+                                <li>Suspected abuse or neglect of a child, elderly, or vulnerable person</li>
+                                <li>Legal or court-ordered disclosure</li>
+                            </ul>
+                            <p>Only the minimum necessary information will be disclosed in such cases.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="form-section">
+                        <h3>4. Dual Relationship Policy</h3>
+                        <p>To ensure the highest quality of professional and ethical counseling services, the relationship between the counselor and the client is strictly limited to a counselor–client relationship only.</p>
+                    </div>
+                    
+                    <div class="form-section">
+                        <h3>5. Client Rights</h3>
+                        <ul>
+                            <li>Ask questions about the counseling process</li>
+                            <li>Receive respectful, ethical, and professional care</li>
+                            <li>Decline to answer any question</li>
+                            <li>End counseling at any time without penalty</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="form-section">
+                        <h3>6. Client Responsibilities</h3>
+                        <ul>
+                            <li>Actively work therapeutic tasks with the counselor toward agreed counseling goals</li>
+                            <li>Inform the counselor as early as possible if a session needs to be canceled or missed</li>
+                            <li>Make payments on time according to the agreed arrangement</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="form-section">
+                        <h3>7. Fees and Payment</h3>
+                        <div class="fee-box">
+                            <h4>Session Fees</h4>
+                            <div class="fee-amount">2000 ETB</div>
+                            <p>Per Session</p>
+                            <div class="fee-amount">1000 ETB</div>
+                            <p>Per Hour</p>
+                            <p>Payment is expected on time, before or at the session, as agreed.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="form-section">
+                        <h3>8. Emergency / Concerned Person Contact</h3>
+                        <p>Name of Person Concerned About the Client: __________________________</p>
+                        <p>Relationship to Client: __________________________</p>
+                        <p>Phone Number: __________________________</p>
+                    </div>
+                    
+                    <div class="form-section">
+                        <h3>Agreement</h3>
+                        <p>I confirm that I understand this information and agree to receive counseling services from Fikir Psych "Where You Talk to Heal."</p>
+                        <p>Client Name: __________________________</p>
+                        <p>Client Signature: __________________________ Date: ______________________</p>
+                        <p>Counselor Signature: ___________________ Date: ______________________</p>
+                    </div>
+                </div>
+                
+                <!-- Amharic Version -->
+                <div class="lang-content amharic" data-lang="am">
+                    <div class="form-section">
+                        <h3>1. የአማካሪው መረጃ</h3>
+                        <p><strong>ፍቅርተ ጌታሁን</strong>፣ የጤና መኮንን እና የምክክር ሥነ-ልቦና ባለሙያ (ማስተርስ)። ከአምስት ዓመታት በላይ የስራ ልምድ በአለም አቀፍ የመንግስታዊ ያልሆኑ ድርጅቶች እና በአካባቢያዊ ሆስፒታሎች። የጥምር ሙያ ባለቤት መሆኔ እናደመሆናችን ሚስጢራዊነቱን የጠበቀ በርህራሄ የተሞላ አገልግሎት መስጠቴ ልዩ መገለጫዬ ነው።</p>
+                    </div>
+                    
+                    <div class="form-section">
+                        <h3>2. ዓላማ</h3>
+                        <p>ምክክር የሙያ ሥነ-ልቦና አገልግሎት ግለሰቦች ራሳቸውን እንዲረዱ፣ ስሜታዊ፣ ባህሪያዊ፣ ግንኙነታዊ እና የአእምሮ ጤና ተግዳሮቶችን እንዲቆጣጠሩ፣ እንዲሁም የረጅም ጊዜ ጽናት (resilience) እንዲገነቡ የሚያግዝ ነው።</p>
+                        <p><strong>አገልግሎቶች የሚሰጡት፡</strong></p>
+                        <ul>
+                            <li>በአካል በመገኘት (In-Person Counseling)</li>
+                            <li>በመስመር ላይ (Tele-Counseling / Online)</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="form-section">
+                        <h3>3. ሚስጥራዊነት (Confidentiality)</h3>
+                        <p>በምክክር ወቅት የሚጋራው ሁሉም መረጃ በጥብቅ ሚስጥራዊ ሆኖ ይቀመጣል፣ እና በሙያዊ ሥነ ምግባር ደረጃዎች መሠረት ይጠበቃል።</p>
+                        <div class="highlight-box">
+                            <p><strong>ሚስጢራዊነቱ ሊገደብ የሚችልበት አጋጣሚዎች፡</strong></p>
+                            <ul>
+                                <li>በራስ ላይ ወይም ለሌሎች ከፍተኛ ጉዳት የመድረስ አደጋ ሲኖር</li>
+                                <li>ለሕግ ወይም ለፍርድ ቤት ትዕዛዝ ሲፈለግ</li>
+                                <li>ለታካሚው አስፈላጊ ሆኖ ሲገኝ</li>
+                            </ul>
+                            <p>በእንደዚህ አይነት ሁኔታዎች ውስጥ የሚፈጸመው የመረጃ ይፋየት በተቻለ መጠን ትንሽ እና አስፈላጊ የሆነው ብቻ ይሆናል።</p>
+                        </div>
+                    </div>
+                    
+                    <div class="form-section">
+                        <h3>4. የሁለት ግንኙነት ፖሊሲ (Dual Relationship Policy)</h3>
+                        <p>ከፍተኛ ጥራት ያለውን ሙያዊ እና ሥነ ምግባራዊ የምክክር አገልግሎት ለማረጋገጥ፣ በአማካሪውና በተቀባዩ መካከል ያለው ግንኙነት የባለሙያ እና የተገልጋይ ግንኙነት ብቻ ሆኖ የተገደበ ነው።</p>
+                    </div>
+                    
+                    <div class="form-section">
+                        <h3>5. የተቀባይ መብቶች</h3>
+                        <ul>
+                            <li>ስለ ምክር ሂደት ጥያቄ መጠየቅ</li>
+                            <li>በአክብሮት፣ በሥነ ምግባርና በሙያዊነት እንክብካቤ ማግኘት</li>
+                            <li>ማንኛውንም ጥያቄ መመለስ መቃወም</li>
+                            <li>ምክክሩን በማንኛውም ጊዜ ማቋረጥ</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="form-section">
+                        <h3>6. የተቀባይ ኃላፊነቶች</h3>
+                        <ul>
+                            <li>ከአማካሪው ጋር በተስማማው የምክር ግብ ላይ ተሳትፎ በማድረግ ለውጤታማነቱ መሥራት</li>
+                            <li>የመክክር ቀን መሰረዝ ወይም መቅረት ከፈለጉ በተቻለ ፍጥነት ማሳወቅ</li>
+                            <li>በተስማማው ውል መሠረት ክፍያዎችን በጊዜው መክፈል</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="form-section">
+                        <h3>7. ክፍያ</h3>
+                        <div class="fee-box">
+                            <h4>የክፍያ ዋጋዎች</h4>
+                            <div class="fee-amount">2000 ብር</div>
+                            <p>ለአንድ ግዜ ምክክር</p>
+                            <div class="fee-amount">1000 ብር</div>
+                            <p>ለአንድ ሰዓት</p>
+                            <p>ክፍያው በተስማማው መሠረት በጊዜው ፣ ከስልጠናው በፊት ወይም በስልጠናው ጊዜ የመክፈል ግዴታ አለ።</p>
+                        </div>
+                    </div>
+                    
+                    <div class="form-section">
+                        <h3>8. ድንገተኛ ሁኔታ የቅርብ ተጠሪ</h3>
+                        <p>ስም፡ __________________________</p>
+                        <p>ከተቀባዩ ጋር ያለው ግንኙነት፡ __________________________</p>
+                        <p>ስልክ ቁጥር፡ __________________________</p>
+                    </div>
+                    
+                    <div class="form-section">
+                        <h3>ስምምነት</h3>
+                        <p>ይህን መረጃ ተረድቻለሁ እና ከፍቅር ስነልቦና "በምክክር እንዳን!" የምክክር አገልግሎት ለመጀመር ተስማምቻለሁ።</p>
+                        <p>የተቀባዩ ስም፡ __________________________</p>
+                        <p>ፊርማ፡ __________________________ ቀን፡ ______________________</p>
+                        <p>የአማካሪ ፊርማ፡ ___________________ ቀን፡ ______________________</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <div class="lang-content active" data-lang="en">
+                    <h2>Contact & Connect</h2>
+                    <p>Get in touch to start your healing journey. We're here to support you.</p>
+                </div>
+                <div class="lang-content amharic" data-lang="am">
+                    <h2>አግኙን እና ተገናኙ</h2>
+                    <p>የመድሀኒት ጉዞዎን ለመጀመር አግኙን። ለመርዳት እዚህ አለን።</p>
+                </div>
+            </div>
+            
+            <div class="contact-info">
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fab fa-telegram"></i>
+                    </div>
+                    <div class="lang-content active" data-lang="en">
+                        <h3>Telegram Channel</h3>
+                        <p>Join our Telegram channel for anonymous support and guidance.</p>
+                        <a href="https://t.me/fikirpsych" target="_blank" class="contact-link">t.me/fikirpsych</a>
+                    </div>
+                    <div class="lang-content amharic" data-lang="am">
+                        <h3>ቴሌግራም ቻናል</h3>
+                        <p>ለስም አልባ ድጋፍ እና መመሪያ የኛን ቴሌግራም ቻናል ይቀላቀሉ።</p>
+                        <a href="https://t.me/fikirpsych" target="_blank" class="contact-link">t.me/fikirpsych</a>
+                    </div>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <div class="lang-content active" data-lang="en">
+                        <h3>Phone Contact</h3>
+                        <p>Call or message for appointments and inquiries.</p>
+                        <a href="tel:+251913101125" class="contact-link">+251 913 101125</a>
+                    </div>
+                    <div class="lang-content amharic" data-lang="am">
+                        <h3>የስልክ አድራሻ</h3>
+                        <p>ለቀጠሮዎች እና ለጥያቄዎች ይደውሉ ወይም መልእክት ይላኩ።</p>
+                        <a href="tel:+251913101125" class="contact-link">+251 913 101125</a>
+                    </div>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <div class="lang-content active" data-lang="en">
+                        <h3>Telegram Username</h3>
+                        <p>Direct contact via Telegram username.</p>
+                        <a href="https://t.me/fkrgetahun" target="_blank" class="contact-link">@fkrgetahun</a>
+                    </div>
+                    <div class="lang-content amharic" data-lang="am">
+                        <h3>ቴሌግራም ተጠቃሚ ስም</h3>
+                        <p>በቴሌግራም ተጠቃሚ ስም ቀጥታ አግኙን።</p>
+                        <a href="https://t.me/fkrgetahun" target="_blank" class="contact-link">@fkrgetahun</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="telegram-group">
+                <div class="lang-content active" data-lang="en">
+                    <h3>Join Our Support Community</h3>
+                    <p>Connect with others in our Telegram group with over 1,480 members who are on similar healing journeys.</p>
+                    <div class="member-count">1,480+ Members</div>
+                    <a href="https://t.me/fikirpsych" target="_blank" class="cta-button">Join Group</a>
+                </div>
+                <div class="lang-content amharic" data-lang="am">
+                    <h3>የድጋፍ ማህበረሰባችንን ይቀላቀሉ</h3>
+                    <p>ከ1,480 በላይ አባላት ያሉት በቴሌግራም ቡድናችን ውስጥ ከሌሎች ጋር ይገናኙ።</p>
+                    <div class="member-count">1,480+ አባላት</div>
+                    <a href="https://t.me/fikirpsych" target="_blank" class="cta-button">ቡድን ይቀላቀሉ</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <div class="footer-logo">Fikir<span>Psych</span></div>
+                    <div class="lang-content active" data-lang="en">
+                        <p>Professional counseling services where you talk to heal. Offering both in-person and online therapy sessions with confidentiality and empathy.</p>
+                    </div>
+                    <div class="lang-content amharic" data-lang="am">
+                        <p>ሙያዊ የምክክር አገልግሎት በምክክር እንዳን። ሚስጢራዊነት እና ርህራሄ በማድረግ በአካል እና በመስመር ላይ የምክክር አገልግሎቶችን እናቀርባለን።</p>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="lang-content active" data-lang="en">
+                        <h4>Quick Links</h4>
+                    </div>
+                    <div class="lang-content amharic" data-lang="am">
+                        <h4>ፈጣን አገናኞች</h4>
+                    </div>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#consent">Consent Form</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="lang-content active" data-lang="en">
+                        <h4>Contact Info</h4>
+                    </div>
+                    <div class="lang-content amharic" data-lang="am">
+                        <h4>የመገኛ መረጃ</h4>
+                    </div>
+                    <ul>
+                        <li><i class="fab fa-telegram"></i> <a href="https://t.me/fikirpsych" target="_blank">t.me/fikirpsych</a></li>
+                        <li><i class="fas fa-user-circle"></i> <a href="https://t.me/fkrgetahun" target="_blank">@fkrgetahun</a></li>
+                        <li><i class="fas fa-phone-alt"></i> <a href="tel:+251913101125">+251 913 101125</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <div class="lang-content active" data-lang="en">
+                    <p>&copy; 2026 Fikir Psych Counseling Center. All rights reserved. "Where You Talk to Heal"</p>
+                </div>
+                <div class="lang-content amharic" data-lang="am">
+                    <p>© 2026 ፍቅር ስነልቦና የምክክር ማዕከል። ሁሉም መብቶች የተጠበቁ ናቸው። "በምክክር እንዳን!"</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <div class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+
+    <script>
+        // Language toggle functionality
+        document.querySelectorAll('.lang-btn').forEach(button => {
+            button.addEventListener('click', () => {
+                // Update active button
+                document.querySelectorAll('.lang-btn').forEach(btn => {
+                    btn.classList.remove('active');
+                });
+                button.classList.add('active');
+                
+                // Get selected language
+                const lang = button.getAttribute('data-lang');
+                
+                // Show content for selected language
+                document.querySelectorAll('.lang-content').forEach(content => {
+                    content.classList.remove('active');
+                });
+                
+                document.querySelectorAll(`.lang-content[data-lang="${lang}"]`).forEach(content => {
+                    content.classList.add('active');
+                });
+            });
+        });
+        
+        // Mobile menu functionality
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileNav = document.getElementById('mobileNav');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileNav.classList.toggle('active');
+            mobileMenuBtn.innerHTML = mobileNav.classList.contains('active') 
+                ? '<i class="fas fa-times"></i>' 
+                : '<i class="fas fa-bars"></i>';
+        });
+        
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('.mobile-nav a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileNav.classList.remove('active');
+                mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+            });
+        });
+        
+        // Back to top button
+        const backToTop = document.getElementById('backToTop');
+        
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                backToTop.classList.add('visible');
+            } else {
+                backToTop.classList.remove('visible');
+            }
+        });
+        
+        backToTop.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Initialize with English language
+        document.addEventListener('DOMContentLoaded', () => {
+            // Set English as default
+            document.querySelectorAll('.lang-content').forEach(content => {
+                content.classList.remove('active');
+            });
+            
+            document.querySelectorAll('.lang-content[data-lang="en"]').forEach(content => {
+                content.classList.add('active');
+            });
+            
+            // Set active button
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            
+            document.querySelector('.lang-btn[data-lang="en"]').classList.add('active');
+        });
+    </script>
+</body>
+</html>
